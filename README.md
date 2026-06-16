@@ -34,4 +34,11 @@ This project can also simply be described as a commercial AI Red-teaming platfor
 
 ## Project Status
 
-🚧 Currently under development as a learning project.
+## Progress Log
+
+### Day 1
+- Created project structure
+- Initialized Git repository
+- Set up FastAPI backend
+- Created first API endpoint
+- Tested API using Swagger docs
