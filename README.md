@@ -42,3 +42,12 @@ This project can also simply be described as a commercial AI Red-teaming platfor
 - Set up FastAPI backend
 - Created first API endpoint
 - Tested API using Swagger docs
+### Day 2
+Configured SQLite database
+Created database models using SQLAlchemy
+Added POST /test endpoint
+Added GET /history endpoint
+Learned to use Pydantic request models
+Tested API endpoints through Swagger UI
+Set up GitHub repository and pushed backend code
+Resolved Python virtual environment and dependency issues
