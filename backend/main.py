@@ -29,3 +29,13 @@ def test_prompt(data: PromptRequest):
         "response": "Sample AI response",
         "risk": "Needs Review"
     }
+@app.get("/history")
+def get_history():
+    return {
+        "message": "History endpoint coming soon"
+    }
+@app.get("/history")
+def get_history():
+    return {
+        "message": "History endpoint coming soon"
+    }        
