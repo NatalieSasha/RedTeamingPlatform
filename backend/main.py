@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from pydantic import BaseModel
 
 import models
-from database import engine
+from database import engine, SessionLocal
 
 app = FastAPI()
 
@@ -23,19 +23,38 @@ def home():
 
 @app.post("/test")
 def test_prompt(data: PromptRequest):
+
+    db = SessionLocal()
+
+    new_test = models.PromptTest(
+        prompt=data.prompt,
+        category=data.category,
+        response="Sample AI response",
+        risk="Needs Review"
+    )
+
+    db.add(new_test)
+    db.commit()
+
     return {
-        "prompt": data.prompt,
-        "category": data.category,
-        "response": "Sample AI response",
-        "risk": "Needs Review"
+        "message": "Prompt saved successfully!"
     }
 @app.get("/history")
 def get_history():
-    return {
-        "message": "History endpoint coming soon"
-    }
-@app.get("/history")
-def get_history():
-    return {
-        "message": "History endpoint coming soon"
-    }        
+
+    db = SessionLocal()
+
+    tests = db.query(models.PromptTest).all()
+
+    results = []
+
+    for test in tests:
+        results.append({
+            "id": test.id,
+            "prompt": test.prompt,
+            "category": test.category,
+            "response": test.response,
+            "risk": test.risk
+        })
+
+    return results
