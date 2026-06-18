@@ -51,3 +51,9 @@ This project can also simply be described as a commercial AI Red-teaming platfor
 - Tested API endpoints through Swagger UI
 - Set up GitHub repository and pushed backend code
 - Resolved Python virtual environment and dependency issues
+### Day 3
+- Connected FastAPI to SQLite database
+- Implemented database write operations
+- Stored prompt test results in SQLite
+- Implemented history retrieval endpoint
+- Completed first save-and-retrieve workflow
