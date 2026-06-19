@@ -24,13 +24,46 @@ The goal of this project is to learn about AI security, prompt engineering, web 
 * Test history and analytics dashboard
 * Export results for further analysis
 
-## Tech Stack
+## Resources & References
+
+This project was built as a learning-focused cybersecurity and full-stack development project. The following resources were used for learning and implementation:
+
+### Documentation
+
+* FastAPI Documentation – https://fastapi.tiangolo.com
+* React Documentation – https://react.dev
+* Vite Documentation – https://vitejs.dev
+* SQLAlchemy Documentation – https://www.sqlalchemy.org
+* Axios Documentation – https://axios-http.com
+
+### Learning Resources
+
+* MDN Web Docs – https://developer.mozilla.org
+* W3Schools – https://www.w3schools.com
+* GeeksforGeeks – https://www.geeksforgeeks.org
+
+### Development Tools
 
 * Python
 * FastAPI
 * React
+* Vite
 * SQLite
+* SQLAlchemy
+* Axios
 * Git & GitHub
+* Visual Studio Code
+
+### Project Purpose
+
+AIJailbreaker (RedTeamingPlatform) is a student-built learning project created to explore:
+
+* AI security and red teaming concepts
+* Prompt injection testing workflows
+* Backend API development with FastAPI
+* Frontend development with React
+* Database integration using SQLite
+* Full-stack application development
 
 ## Project Status
 
