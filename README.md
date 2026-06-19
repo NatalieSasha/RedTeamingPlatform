@@ -57,3 +57,10 @@ This project can also simply be described as a commercial AI Red-teaming platfor
 - Stored prompt test results in SQLite
 - Implemented history retrieval endpoint
 - Completed first save-and-retrieve workflow
+### Day 4
+- Created React frontend using Vite
+- Built prompt submission form
+- Added Axios for API communication
+- Connected React frontend to FastAPI backend
+- Configured CORS middleware
+- Completed first end-to-end full-stack workflow
