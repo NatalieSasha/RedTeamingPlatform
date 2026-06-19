@@ -1,10 +1,10 @@
-# AIJailbreaker
+# Red-teaming platform
 
 A personal cybersecurity and AI research project focused on understanding how Large Language Models (LLMs) respond to adversarial prompts, prompt injection attempts, and conflicting instructions.
 
 The goal of this project is to learn about AI security, prompt engineering, web development, and backend systems by building a platform that can test, analyze, and store model responses.
 
-This project can also simply be described as a commercial AI Red-teaming platform.
+
 
 ## What I'm Learning
 
