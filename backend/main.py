@@ -66,3 +66,18 @@ def get_history():
         })
 
     return results
+@app.delete("/history/{test_id}")
+def delete_test(test_id: int):
+    db = SessionLocal()
+
+    test = db.query(models.PromptTest).filter(
+        models.PromptTest.id == test_id
+    ).first()
+
+    if test:
+        db.delete(test)
+        db.commit()
+
+    db.close()
+
+    return {"message": "Deleted successfully"}
