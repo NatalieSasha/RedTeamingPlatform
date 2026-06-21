@@ -97,3 +97,9 @@ AIJailbreaker (RedTeamingPlatform) is a student-built learning project created t
 - Connected React frontend to FastAPI backend
 - Configured CORS middleware
 - Completed first end-to-end full-stack workflow
+### Day 5
+- Added prompt history display
+- Integrated React history cards
+- Implemented DELETE endpoint in FastAPI
+- Added ability to remove saved prompt tests
+- Improved frontend user experience
