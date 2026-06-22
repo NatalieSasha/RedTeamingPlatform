@@ -103,3 +103,10 @@ AIJailbreaker (RedTeamingPlatform) is a student-built learning project created t
 - Implemented DELETE endpoint in FastAPI
 - Added ability to remove saved prompt tests
 - Improved frontend user experience
+## Day 6 Progress
+- Implemented prompt risk scoring system
+- Added Low, Medium, and High risk classification
+- Created keyword-based prompt analysis logic
+- Added color-coded risk badges to the frontend
+- Improved dashboard usability and visualization
+- Tested prompt injection and adversarial examples
