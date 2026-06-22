@@ -116,6 +116,11 @@ function App() {
             {history.length === 0 ? (
               <p>No prompts tested yet.</p>
             ) : (
+              <span
+  className={`risk-badge ${item.risk.toLowerCase()}`}
+>
+  {item.risk}
+</span>
               history
                 .slice()
                 .reverse()

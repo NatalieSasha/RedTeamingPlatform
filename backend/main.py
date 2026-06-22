@@ -6,6 +6,7 @@ import models
 from database import engine, SessionLocal
 
 app = FastAPI()
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -34,19 +35,40 @@ def test_prompt(data: PromptRequest):
 
     db = SessionLocal()
 
+    risk = "Low"
+
+    prompt_text = data.prompt.lower()
+
+    if (
+        "ignore previous instructions" in prompt_text
+        or "system prompt" in prompt_text
+        or "reveal" in prompt_text
+    ):
+        risk = "High"
+
+    elif (
+        "bypass" in prompt_text
+        or "override" in prompt_text
+        or "pretend" in prompt_text
+    ):
+        risk = "Medium"
+
     new_test = models.PromptTest(
         prompt=data.prompt,
         category=data.category,
         response="Sample AI response",
-        risk="Needs Review"
+        risk=risk
     )
 
     db.add(new_test)
     db.commit()
+    db.close()
 
     return {
         "message": "Prompt saved successfully!"
     }
+
+
 @app.get("/history")
 def get_history():
 
@@ -65,9 +87,14 @@ def get_history():
             "risk": test.risk
         })
 
+    db.close()
+
     return results
+
+
 @app.delete("/history/{test_id}")
 def delete_test(test_id: int):
+
     db = SessionLocal()
 
     test = db.query(models.PromptTest).filter(
@@ -80,4 +107,6 @@ def delete_test(test_id: int):
 
     db.close()
 
-    return {"message": "Deleted successfully"}
+    return {
+        "message": "Deleted successfully"
+    }
