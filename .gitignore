@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets / local configuration
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Databases (never commit local data)
+*.db
+*.sqlite
+*.sqlite3
+backend/test_*.db
+backend/*.db-journal
+backend/*.db-wal
+backend/*.db-shm
+
+# Node / frontend build output
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.local
+
+# Generated artifacts
+sbom.json
+coverage.xml
+report.json
+report.csv
+
+# Editor / OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

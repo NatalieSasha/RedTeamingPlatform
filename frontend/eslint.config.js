@@ -17,5 +17,11 @@ export default defineConfig([
       globals: globals.browser,
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
+    rules: {
+      // This project loads API data in mount/refresh effects. The React Compiler
+      // rule flags the initial setState inside those async loaders even though
+      // it is the intended data-fetching pattern here.
+      'react-hooks/set-state-in-effect': 'off',
+    },
   },
 ])
